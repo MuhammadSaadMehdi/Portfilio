@@ -1,16 +1,49 @@
-# React + Vite
+# 🌐 Portfilio — Personal Portfolio Website (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built using **React.js** and **Vite**, designed to showcase your projects, blogs, and contact details with a clean professional UI.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🖼️ Features
+- ⚡ Built with **React.js (Vite)**
+- 🎨 Fully responsive and modern design
+- 🧩 Component-based architecture
+- 💼 Projects showcase section
+- 📰 Blog section
+- 📞 Contact form with Google Maps
+- 📂 Clean and reusable code structure
+- 🧠 Easy to modify and extend
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+| Category | Tools |
+|-----------|--------|
+| **Frontend** | React.js, Vite |
+| **Styling** | CSS3 / Tailwind / Custom Styles |
+| **Icons** | React Icons / Lucide Icons |
+| **Version Control** | Git & GitHub |
+| **Deployment** | GitHub Pages / Vercel |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 👨‍💻 Author
+
+**Muhammad Saad Mehdi**
+
+- 📧 Email: [muhammadsaad172900@gmail.com](mailto:muhammadsaad172900@gmail.com)
+- 🌐 GitHub: [github.com/MuhammadSaadMehdi](https://github.com/MuhammadSaadMehdi)
+
+## 📦 Installation & Setup
+
+Clone this repository:
+```bash
+git clone https://github.com/MuhammadSaadMehdi/Portfilio.git
+cd Portfilio
+npm install
+npm run dev
+http://localhost:5173 ( Search In Browser)
+
+
+
