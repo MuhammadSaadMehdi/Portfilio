@@ -42,7 +42,7 @@ Clone this repository:
 git clone https://github.com/MuhammadSaadMehdi/Portfilio.git
 cd Portfilio
 npm install
-npm run dev
+npm run start
 http://localhost:5173 ( Search In Browser)
 
 
